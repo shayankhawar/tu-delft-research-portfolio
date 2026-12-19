@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research portfolio of Muhammad Shayan Khawar for the TU Delft PhD in Multi-Agent Systems for Human-Building Coordination.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'none'; font-src 'none'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Muhammad Shayan Khawar | Research Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172e2e;
+      --muted: #475e5a;
+      --teal: #165954;
+      --rule: #cbd7d2;
+      --pale: #edf3ef;
+      --display: Georgia, "Times New Roman", serif;
+      font: 100%/1.55 "Segoe UI", system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #fff; color: var(--ink); }
+    a {
+      color: var(--teal);
+      text-decoration-thickness: 1px;
+      text-underline-offset: .2em;
+      overflow-wrap: anywhere;
+    }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #af4a08; outline-offset: 3px; }
+    .wrap { width: min(calc(100% - clamp(2rem, 8vw, 7rem)), 74rem); margin-inline: auto; }
+    .skip {
+      position: absolute; top: .7rem; left: .7rem; z-index: 1;
+      padding: .6rem 1rem; background: #fff; transform: translateY(-160%);
+    }
+    .skip:focus { transform: none; }
+    header { background: #143f3c; color: #fff; }
+    .masthead {
+      display: grid; grid-template-columns: 3fr 2fr; align-items: end;
+      gap: 2.5rem; padding-block: clamp(2.3rem, 5vw, 4.4rem);
+    }
+    .label {
+      margin: 0 0 .85rem; color: #c4ded3; font-size: .78rem;
+      font-weight: 650; letter-spacing: .12em; text-transform: uppercase;
+    }
+    h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; }
+    h1 { font-size: clamp(2.7rem, 5vw, 4.5rem); line-height: 1.03; letter-spacing: -.045em; }
+    h1 span { display: block; }
+    .application { border-left: 1px solid #6f9289; padding-left: clamp(1rem, 3vw, 2.5rem); }
+    .application p:last-child {
+      margin: 0; max-width: 29ch; font-size: clamp(1.1rem, 1.9vw, 1.45rem); line-height: 1.35;
+    }
+    nav { background: var(--pale); border-bottom: 1px solid var(--rule); }
+    nav ul {
+      display: flex; flex-wrap: wrap; gap: 0 clamp(1rem, 3.3vw, 3.4rem);
+      list-style: none; padding: .35rem 0; margin-block: 0;
+    }
+    nav a { display: inline-block; padding-block: .58rem; font-size: .94rem; font-weight: 620; }
+    main { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); column-gap: clamp(2rem, 6vw, 5.5rem); }
+    section { min-width: 0; padding-block: clamp(1.65rem, 3.7vw, 3.25rem); scroll-margin-top: 1rem; }
+    section:has(table) { grid-column: 1 / -1; border-top: 1px solid var(--rule); }
+    h2 { margin-bottom: 1.1rem; font-size: clamp(1.7rem, 2.9vw, 2.5rem); line-height: 1.15; letter-spacing: -.035em; }
+    p { margin: 0 0 .85rem; }
+    p:last-child { margin-bottom: 0; }
+    .profile { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr); margin: 0; }
+    .profile dt, .profile dd { margin: 0; border-top: 1px solid var(--rule); padding-block: .56rem; }
+    .profile dt { color: var(--muted); font-size: .9rem; font-weight: 600; padding-right: .6rem; }
+    .profile dd { line-height: 1.45; }
+    .profile dd em { font-family: var(--display); font-size: 1.06em; }
+    #motivation p { max-width: 62ch; }
+    .table-scroll { overflow-x: auto; border-bottom: 1px solid var(--rule); }
+    table { width: 100%; min-width: 39rem; border-collapse: collapse; table-layout: fixed; }
+    col.topic { width: 27%; } col.work { width: 46%; } col.evidence { width: 27%; }
+    th, td { text-align: left; vertical-align: top; padding: .85rem 1rem; overflow-wrap: anywhere; }
+    thead th { background: #214b47; color: #fff; font-size: .9rem; font-weight: 650; }
+    tbody th { font-weight: 650; line-height: 1.45; }
+    tbody tr + tr > * { border-top: 1px solid var(--rule); }
+    tbody tr:nth-child(even) { background: #f6f8f6; }
+    td:last-child { color: var(--muted); font-size: .94rem; }
+    .scroll-note { display: none; }
+    @media screen {
+      section:has(table) { container-type: inline-size; }
+      @container (width < 39rem) {
+        .scroll-note { display: block; margin-bottom: .6rem; color: var(--muted); font-size: .87rem; }
+      }
+    }
+    footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1rem; padding-block: 1.35rem; }
+    @media (max-width: 55rem) {
+      main { display: block; }
+      section + section { border-top: 1px solid var(--rule); }
+      .profile { max-width: 42rem; }
+    }
+    @media (max-width: 43rem) {
+      .masthead { grid-template-columns: 1fr; gap: 1.5rem; }
+      h1 span { display: inline; }
+      .application { padding-left: 1rem; }
+      .application .label { margin-bottom: .35rem; }
+      nav a { padding-block: .5rem; }
+      th, td { padding: .7rem .8rem; }
+    }
+    @media (max-width: 32rem) {
+      .profile { display: block; }
+      .profile dt { padding: .5rem 0 .1rem; }
+      .profile dd { padding: 0 0 .5rem; border: 0; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      :root { font-size: 10pt; }
+      .wrap { width: 100%; }
+      nav, footer, .skip, .scroll-note { display: none; }
+      header, thead th, tbody tr:nth-child(even) { background: #fff; color: #111; }
+      .masthead { display: block; padding: 0 0 .7rem; border-bottom: 1px solid #777; }
+      .label, .application .label { color: #333; margin: 0 0 .2rem; }
+      h1 { font-size: 23pt; }
+      h1 span { display: inline; }
+      .application { border: 0; padding: 0; margin-top: .6rem; }
+      .application p:last-child { max-width: none; font-size: 11pt; }
+      main { display: block; }
+      section { padding: .75rem 0; }
+      h2 { margin-bottom: .45rem; font-size: 16pt; break-after: avoid; }
+      #motivation p { max-width: none; }
+      .profile { display: grid; max-width: none; }
+      .profile dt, .profile dd { padding: .2rem 0; border-top: 1px solid #ccc; }
+      .table-scroll { overflow: visible; }
+      table { min-width: 0; font-size: 9.5pt; }
+      th, td { padding: .4rem .5rem; }
+      tr { break-inside: avoid; }
+      thead { display: table-header-group; }
+      thead th { border-block: 1px solid #666; }
+      a { color: #111; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to portfolio</a>
+  <header>
+    <div class="masthead wrap">
+      <div>
+        <p class="label">Research portfolio</p>
+        <h1>Muhammad <span>Shayan Khawar</span></h1>
+      </div>
+      <div class="application">
+        <p class="label">TU Delft · PhD application</p>
+        <p>Multi-Agent Systems for Human-Building Coordination</p>
+      </div>
+    </div>
+    <nav aria-label="Portfolio sections">
+      <ul class="wrap">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#motivation">Motivation</a></li>
+        <li><a href="#technical-skills">Technical skills</a></li>
+        <li><a href="#experience-fit">Experience and fit</a></li>
+        <li><a href="#selected-work">Selected work and code</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section id="profile" aria-labelledby="profile-title">
+      <h2 id="profile-title">Profile</h2>
+      <dl class="profile">
+        <dt>Master's degree</dt><dd>MS in Computer Engineering (2025)</dd>
+        <dt>University</dt><dd>Information Technology University, Lahore, Pakistan</dd>
+        <dt>CGPA</dt><dd>3.87 / 4.00</dd>
+        <dt>Thesis title</dt><dd><em>Reference Design of a Learned Image Signal Processor for Hardware Implementation</em></dd>
+        <dt>Current roles</dt><dd>Research Assistant, LUMS Energy Institute<br>Technical Manager, Enfo.ai and Neubolt Energy Services</dd>
+        <dt>Earliest start</dt><dd>Available immediately for remote work. I can start on site after one month’s notice.</dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/shayankhawar">shayankhawar</a></dd>
+      </dl>
+    </section>
+    <section id="motivation" aria-labelledby="motivation-title">
+      <h2 id="motivation-title">Motivation</h2>
+      <p>Building EnConnect to read energy meters and smart breakers left me with a question. When a reading is hours old, what can a building agent infer, and when should it ask the operator? In my Lahore solar-storage study, I tested how well I could reconstruct missing demand by holding out weeks of meter readings.</p>
+      <p>What draws me to TU Delft’s Human–Building Coordination project is the chance to study what happens when the readings and the people in the room disagree. If an agent recommends reducing cooling but an occupant already feels too warm, I want to test how agents for energy use and comfort can explain their reasoning and revise a recommendation together.</p>
+    </section>
+    <section id="technical-skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical skills</h2>
+      <p class="scroll-note" id="skills-scroll">Scroll across to read the evidence column.</p>
+      <div class="table-scroll" role="region" aria-labelledby="skills-title" aria-describedby="skills-scroll" tabindex="0">
+        <table aria-labelledby="skills-title">
+          <colgroup><col class="topic"><col class="work"><col class="evidence"></colgroup>
+          <thead><tr><th scope="col">Language, framework, or tool</th><th scope="col">Past project</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row">Python, Jupyter, PVWatts</th>
+              <td>Reconstructed hourly demand for ten Lahore households and compared six ways of storing and dispatching rooftop solar energy.</td>
+              <td>Study inputs include the <a href="https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html">LUMS residential meter dataset</a> and the <a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts v8</a> solar model.</td>
+            </tr>
+            <tr>
+              <th scope="row">C#</th>
+              <td>Developed the EnConnect polling application, which reads industrial meters, stores readings locally and synchronises them with a cloud dashboard.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Modbus TCP, Modbus RTU, RS-485</th>
+              <td>Connected power analysers, smart breakers, and temperature and humidity sensors to EnConnect through industrial gateways.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Python for fixed-point modelling</th>
+              <td>Implemented the fixed-point reference for a learned image signal processor and compared its output with the software model.</td>
+              <td><a href="#thesis-project">Thesis project summary</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Verilog and FPGA design</th>
+              <td>Built a Verilog hardware reference for the image processor and specified a tiled architecture for parallel convolution.</td>
+              <td><a href="#thesis-project">Thesis project summary</a></td>
+            </tr>
+            <tr>
+              <th scope="row">CNN inference</th>
+              <td>Traced a mismatch in the layout of the model weights and checked the corrected output against the software reference.</td>
+              <td><a href="#thesis-project">Thesis project summary</a></td>
+            </tr>
+            <tr>
+              <th scope="row">CAN bus, BLE, Wi-Fi</th>
+              <td>Developed a tracking and telemetry device for electric three-wheelers and connected the swappable battery management system to the vehicle’s CAN bus.</td>
+              <td><a href="https://mitigation-action.org/projects/pakistan-swappable-battery-based-network-for-promoting-electric-vehicles/">Battery Swapping Network programme overview</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="experience-fit" aria-labelledby="fit-title">
+      <h2 id="fit-title">Experience and fit</h2>
+      <p class="scroll-note" id="fit-scroll">Scroll across to read the evidence column.</p>
+      <div class="table-scroll" role="region" aria-labelledby="fit-title" aria-describedby="fit-scroll" tabindex="0">
+        <table aria-labelledby="fit-title">
+          <colgroup><col class="topic"><col class="work"><col class="evidence"></colgroup>
+          <thead><tr><th scope="col">Requirement or research activity</th><th scope="col">Experience and contribution</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row">Software prototyping and integration</th>
+              <td>Building agents need consistent readings from different devices. I built EnConnect to collect industrial meter and breaker data in one system.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Learning from incomplete measurements</th>
+              <td>A missing meter reading can change estimated demand. I filled gaps using comparable days, then tested the reconstruction against weeks of readings I had held out.</td>
+              <td>Study input from the <a href="https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html">LUMS residential meter dataset</a>.</td>
+            </tr>
+            <tr>
+              <th scope="row">Machine-learning model validation</th>
+              <td>A model can change behaviour when ported to hardware. I found a weight-layout mismatch by comparing fixed-point CNN inference with its software reference.</td>
+              <td><a href="#thesis-project">Thesis project summary</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Modelling and evaluation</th>
+              <td>Operating rules affect when stored energy can meet demand. I simulated hourly energy balances for ten homes and compared unmet demand across six cases.</td>
+              <td><a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts v8 solar model</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Environmental and energy sensing</th>
+              <td>Relating comfort to energy use requires both indoor and electrical measurements. I integrated temperature and humidity sensors, power analysers and smart breakers into industrial monitoring.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Hardware–software integration</th>
+              <td>A controller needs interpretable battery readings. I built a CAN logger and integrated the battery management system with the vehicle bus for a swappable battery programme.</td>
+              <td><a href="https://mitigation-action.org/projects/pakistan-swappable-battery-based-network-for-promoting-electric-vehicles/">Battery Swapping Network programme overview</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Research collaboration and delivery</th>
+              <td>Building research crosses disciplines. At LUMS I contribute to energy research. In industry I coordinate hardware, IoT and software teams.</td>
+              <td><a href="https://web.lums.edu.pk/~eig/people.html">LUMS research group listing</a><br><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Multi-agent learning and knowledge graphs</th>
+              <td>Agents need to exchange observations and reconcile objectives. Multi-agent learning, reinforcement learning and knowledge graphs are areas I would enter through this PhD.</td>
+              <td>Proposed research. My prior work covers sensing and simulation.</td>
+            </tr>
+            <tr>
+              <th scope="row">Occupant preferences and explanations</th>
+              <td>A comfort complaint can challenge an energy-saving recommendation. I want to test when agents should explain, revise or refer a decision to an operator.</td>
+              <td>Proposed research. I have yet to evaluate occupant-facing agents.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="selected-work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work and code</h2>
+      <p class="scroll-note" id="work-scroll">Scroll across to read the sources column.</p>
+      <div class="table-scroll" role="region" aria-labelledby="work-title" aria-describedby="work-scroll" tabindex="0">
+        <table aria-labelledby="work-title">
+          <colgroup><col class="topic"><col class="work"><col class="evidence"></colgroup>
+          <thead><tr><th scope="col">Project</th><th scope="col">Individual contribution</th><th scope="col">Sources and availability</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lahore seasonal solar and storage study</th>
+              <td>I reconstructed demand for ten homes and simulated six storage cases. With a protected summer reserve and home batteries, stored summer solar met 34.5% of modelled winter demand.</td>
+              <td>Study inputs include the <a href="https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html">LUMS residential meter dataset</a> and the <a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts v8 solar model</a>.</td>
+            </tr>
+            <tr>
+              <th scope="row">EnConnect industrial data acquisition</th>
+              <td>I developed the C# application for polling meters and smart breakers, storing readings locally and synchronising them with a cloud dashboard.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a><br>Proprietary implementation.</td>
+            </tr>
+            <tr id="thesis-project">
+              <th scope="row">MS thesis on learned image processing</th>
+              <td>I built Python and Verilog references and corrected a weight-layout mismatch. On one test image, fixed-point and software outputs differed by about 0.2 dB in PSNR.</td>
+              <td>Project summary only. A public thesis copy is unavailable here.</td>
+            </tr>
+            <tr>
+              <th scope="row">EV battery telemetry and integration</th>
+              <td>I developed a CAN logger and battery integration hardware, and led three-wheeler retrofits for swappable batteries.</td>
+              <td><a href="https://mitigation-action.org/projects/pakistan-swappable-battery-based-network-for-promoting-electric-vehicles/">Battery Swapping Network programme overview</a><br>Firmware withheld.</td>
+            </tr>
+            <tr>
+              <th scope="row">Industrial smart energy monitor</th>
+              <td>I developed hardware and firmware for a cloud-connected energy monitor and helped integrate industrial monitoring equipment.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a><br>Hardware and firmware withheld.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="foot wrap">
+      <span>Muhammad Shayan Khawar · Research portfolio</span>
+      <a href="https://careers.tudelft.nl/job/Delft-PhD-Position-Multi-Agent-Systems-for-Human-Building-Coordination-2628-CD/1379623057/">View the PhD vacancy</a>
+    </div>
+  </footer>
+</body>
+</html>
