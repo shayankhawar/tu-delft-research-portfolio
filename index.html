@@ -173,8 +173,8 @@
     </section>
     <section id="motivation" aria-labelledby="motivation-title">
       <h2 id="motivation-title">Motivation</h2>
-      <p>Building EnConnect to read energy meters and smart breakers left me with a question. When a reading is hours old, what can a building agent infer, and when should it ask the operator? In my Lahore solar-storage study, I tested how well I could reconstruct missing demand by holding out weeks of meter readings.</p>
-      <p>What draws me to TU Delft’s Human–Building Coordination project is the chance to study what happens when the readings and the people in the room disagree. If an agent recommends reducing cooling but an occupant already feels too warm, I want to test how agents for energy use and comfort can explain their reasoning and revise a recommendation together.</p>
+      <p>My research interests include embedded systems, IoT-based energy monitoring, and machine learning for energy and mobility applications. My work has included industrial data acquisition at Enfo.ai and air quality sensing at the LUMS Energy Institute.</p>
+      <p>At TU Delft, I want to study how building agents can use sensor data and occupant feedback to manage energy use and indoor comfort.</p>
     </section>
     <section id="technical-skills" aria-labelledby="skills-title">
       <h2 id="skills-title">Technical skills</h2>
@@ -185,39 +185,29 @@
           <thead><tr><th scope="col">Language, framework, or tool</th><th scope="col">Past project</th><th scope="col">Evidence</th></tr></thead>
           <tbody>
             <tr>
-              <th scope="row">Python, Jupyter, PVWatts</th>
-              <td>Reconstructed hourly demand for ten Lahore households and compared six ways of storing and dispatching rooftop solar energy.</td>
-              <td>Study inputs include the <a href="https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html">LUMS residential meter dataset</a> and the <a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts v8</a> solar model.</td>
-            </tr>
-            <tr>
               <th scope="row">C#</th>
-              <td>Developed the EnConnect polling application, which reads industrial meters, stores readings locally and synchronises them with a cloud dashboard.</td>
-              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+              <td>Developed EnConnect, an application that polls industrial devices and synchronizes their data to the cloud.</td>
+              <td><a href="#enconnect">EnConnect project summary</a></td>
             </tr>
             <tr>
-              <th scope="row">Modbus TCP, Modbus RTU, RS-485</th>
-              <td>Connected power analysers, smart breakers, and temperature and humidity sensors to EnConnect through industrial gateways.</td>
-              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+              <th scope="row">Modbus TCP and RS485</th>
+              <td>Connected power analyzers, smart breakers, and temperature and humidity sensors to EnConnect through industrial gateways.</td>
+              <td><a href="#enconnect">EnConnect project summary</a></td>
             </tr>
             <tr>
-              <th scope="row">Python for fixed-point modelling</th>
-              <td>Implemented the fixed-point reference for a learned image signal processor and compared its output with the software model.</td>
-              <td><a href="#thesis-project">Thesis project summary</a></td>
+              <th scope="row">Python</th>
+              <td>Built a fixed-point Python reference model for a learned image signal processor.</td>
+              <td><a href="#thesis-project">MS thesis summary</a></td>
             </tr>
             <tr>
-              <th scope="row">Verilog and FPGA design</th>
-              <td>Built a Verilog hardware reference for the image processor and specified a tiled architecture for parallel convolution.</td>
-              <td><a href="#thesis-project">Thesis project summary</a></td>
+              <th scope="row">Verilog</th>
+              <td>Implemented a CNN-based image signal processor as a hardware reference design targeting FPGA deployment.</td>
+              <td><a href="#thesis-project">MS thesis summary</a></td>
             </tr>
             <tr>
-              <th scope="row">CNN inference</th>
-              <td>Traced a mismatch in the layout of the model weights and checked the corrected output against the software reference.</td>
-              <td><a href="#thesis-project">Thesis project summary</a></td>
-            </tr>
-            <tr>
-              <th scope="row">CAN bus, BLE, Wi-Fi</th>
-              <td>Developed a tracking and telemetry device for electric three-wheelers and connected the swappable battery management system to the vehicle’s CAN bus.</td>
-              <td><a href="https://mitigation-action.org/projects/pakistan-swappable-battery-based-network-for-promoting-electric-vehicles/">Battery Swapping Network programme overview</a></td>
+              <th scope="row">CAN bus, BLE and Wi-Fi</th>
+              <td>Developed and assembled an IoT device for real-time EV tracking and data collection.</td>
+              <td><a href="#battery-project">EV tracking project summary</a></td>
             </tr>
           </tbody>
         </table>
@@ -232,49 +222,34 @@
           <thead><tr><th scope="col">Requirement or research activity</th><th scope="col">Experience and contribution</th><th scope="col">Evidence</th></tr></thead>
           <tbody>
             <tr>
-              <th scope="row">Software prototyping and integration</th>
-              <td>Building agents need consistent readings from different devices. I built EnConnect to collect industrial meter and breaker data in one system.</td>
+              <th scope="row">Software development for monitoring systems</th>
+              <td>Developed EnConnect to collect readings from industrial devices for the company dashboard.</td>
               <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
             </tr>
             <tr>
-              <th scope="row">Learning from incomplete measurements</th>
-              <td>A missing meter reading can change estimated demand. I filled gaps using comparable days, then tested the reconstruction against weeks of readings I had held out.</td>
-              <td>Study input from the <a href="https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html">LUMS residential meter dataset</a>.</td>
+              <th scope="row">Environmental sensing</th>
+              <td>Integrated gas and particle sensors to calculate the Air Quality Index and collect data for air quality research in Pakistan.</td>
+              <td><a href="https://web.lums.edu.pk/~eig/people.html">LUMS research group listing</a> (affiliation)</td>
             </tr>
             <tr>
-              <th scope="row">Machine-learning model validation</th>
-              <td>A model can change behaviour when ported to hardware. I found a weight-layout mismatch by comparing fixed-point CNN inference with its software reference.</td>
-              <td><a href="#thesis-project">Thesis project summary</a></td>
+              <th scope="row">Machine learning and model validation</th>
+              <td>Compared the fixed-point Python reference model with the software model for my MS thesis on learned image processing.</td>
+              <td><a href="#thesis-project">MS thesis summary</a></td>
             </tr>
             <tr>
-              <th scope="row">Modelling and evaluation</th>
-              <td>Operating rules affect when stored energy can meet demand. I simulated hourly energy balances for ten homes and compared unmet demand across six cases.</td>
-              <td><a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts v8 solar model</a></td>
-            </tr>
-            <tr>
-              <th scope="row">Environmental and energy sensing</th>
-              <td>Relating comfort to energy use requires both indoor and electrical measurements. I integrated temperature and humidity sensors, power analysers and smart breakers into industrial monitoring.</td>
-              <td><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
-            </tr>
-            <tr>
-              <th scope="row">Hardware–software integration</th>
-              <td>A controller needs interpretable battery readings. I built a CAN logger and integrated the battery management system with the vehicle bus for a swappable battery programme.</td>
+              <th scope="row">Hardware and software integration</th>
+              <td>Developed hardware that reads data from a battery management system and sends it over the vehicle’s CAN bus.</td>
               <td><a href="https://mitigation-action.org/projects/pakistan-swappable-battery-based-network-for-promoting-electric-vehicles/">Battery Swapping Network programme overview</a></td>
             </tr>
             <tr>
-              <th scope="row">Research collaboration and delivery</th>
-              <td>Building research crosses disciplines. At LUMS I contribute to energy research. In industry I coordinate hardware, IoT and software teams.</td>
-              <td><a href="https://web.lums.edu.pk/~eig/people.html">LUMS research group listing</a><br><a href="https://enfo.ai/">Enfo.ai company overview</a></td>
+              <th scope="row">Interdisciplinary collaboration</th>
+              <td>Lead and coordinate the hardware, IoT and software engineering teams at Neubolt Energy Services and Enfo.ai. Contribute to energy and green mobility research proposals at LUMS.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a><br><a href="https://web.lums.edu.pk/~eig/people.html">LUMS research group listing</a></td>
             </tr>
             <tr>
-              <th scope="row">Multi-agent learning and knowledge graphs</th>
-              <td>Agents need to exchange observations and reconcile objectives. Multi-agent learning, reinforcement learning and knowledge graphs are areas I would enter through this PhD.</td>
-              <td>Proposed research. My prior work covers sensing and simulation.</td>
-            </tr>
-            <tr>
-              <th scope="row">Occupant preferences and explanations</th>
-              <td>A comfort complaint can challenge an energy-saving recommendation. I want to test when agents should explain, revise or refer a decision to an operator.</td>
-              <td>Proposed research. I have yet to evaluate occupant-facing agents.</td>
+              <th scope="row">Multi-agent systems and occupant feedback</th>
+              <td>I would like to extend my experience with sensing and embedded systems to recommendations that account for occupant preferences.</td>
+              <td>Research interest for this PhD.</td>
             </tr>
           </tbody>
         </table>
@@ -288,29 +263,24 @@
           <colgroup><col class="topic"><col class="work"><col class="evidence"></colgroup>
           <thead><tr><th scope="col">Project</th><th scope="col">Individual contribution</th><th scope="col">Sources and availability</th></tr></thead>
           <tbody>
-            <tr>
-              <th scope="row">Lahore seasonal solar and storage study</th>
-              <td>I reconstructed demand for ten homes and simulated six storage cases. With a protected summer reserve and home batteries, stored summer solar met 34.5% of modelled winter demand.</td>
-              <td>Study inputs include the <a href="https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html">LUMS residential meter dataset</a> and the <a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts v8 solar model</a>.</td>
-            </tr>
-            <tr>
-              <th scope="row">EnConnect industrial data acquisition</th>
-              <td>I developed the C# application for polling meters and smart breakers, storing readings locally and synchronising them with a cloud dashboard.</td>
-              <td><a href="https://enfo.ai/">Enfo.ai company overview</a><br>Proprietary implementation.</td>
+            <tr id="enconnect">
+              <th scope="row">Industrial Data Acquisition Software (EnConnect)</th>
+              <td>Developed a C# application that polls industrial devices over Modbus TCP, stores data locally and synchronizes it to the cloud.</td>
+              <td><a href="https://enfo.ai/">Enfo.ai company overview</a><br>Proprietary software.</td>
             </tr>
             <tr id="thesis-project">
               <th scope="row">MS thesis on learned image processing</th>
-              <td>I built Python and Verilog references and corrected a weight-layout mismatch. On one test image, fixed-point and software outputs differed by about 0.2 dB in PSNR.</td>
-              <td>Project summary only. A public thesis copy is unavailable here.</td>
+              <td>Implemented the hardware reference design in Verilog and built a fixed-point Python reference model.</td>
+              <td>The thesis title appears in the <a href="#profile">profile</a>. No public copy is available here.</td>
             </tr>
-            <tr>
-              <th scope="row">EV battery telemetry and integration</th>
-              <td>I developed a CAN logger and battery integration hardware, and led three-wheeler retrofits for swappable batteries.</td>
+            <tr id="battery-project">
+              <th scope="row">Battery Swapping and EV Tracking Device</th>
+              <td>Developed and assembled an IoT device for EV tracking and data collection. Led three-wheeler EV retrofits with swappable battery technology.</td>
               <td><a href="https://mitigation-action.org/projects/pakistan-swappable-battery-based-network-for-promoting-electric-vehicles/">Battery Swapping Network programme overview</a><br>Firmware withheld.</td>
             </tr>
             <tr>
-              <th scope="row">Industrial smart energy monitor</th>
-              <td>I developed hardware and firmware for a cloud-connected energy monitor and helped integrate industrial monitoring equipment.</td>
+              <th scope="row">Smart Energy Monitor</th>
+              <td>Developed hardware and firmware for a cloud-based energy monitoring device.</td>
               <td><a href="https://enfo.ai/">Enfo.ai company overview</a><br>Hardware and firmware withheld.</td>
             </tr>
           </tbody>
